@@ -1,0 +1,107 @@
+/* General design */
+body {
+    background-color: #101820;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+}
+
+/* Main title */
+h1 {
+    color: #FFD700;
+    font-size: 45px;
+    text-transform: uppercase;
+}
+
+/* Subtitles */
+h2 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+h3 {
+    color: #FFD700;
+    font-size: 22px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+/* Decision buttons */
+a {
+    display: inline-block;
+    background-color: #00843D;
+    color: white;
+    padding: 15px 30px;
+    margin: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* When the mouse touches a button */
+a:hover {
+    background-color: #FFD700;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Palmeiras page */
+body.palmeiras {
+    background-color: #075E36;
+}
+
+/* Flamengo page */
+body.flamengo {
+    background-color: #650D16;
+}
+
+/* Successful ending */
+body.success {
+    background-color: #164D30;
+}
+
+/* Negative ending */
+body.failure {
+    background-color: #292929;
+}
+a img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 10px auto;
+}
+
+a p {
+    margin: 5px;
+}
+
+a[href="pg01.html"] {
+    background-color: #006437;
+}
+
+a[href="pg02.html"] {
+    background-color: #C8102E;
+}
+
+img {
+    border-radius: 10px;
+}
